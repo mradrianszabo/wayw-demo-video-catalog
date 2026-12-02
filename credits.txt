@@ -1,0 +1,39 @@
+WAYW Video Demo
+The videos remain subject to the licenses listed below.
+
+Tears of Steel
+Credit: Blender Foundation / Mango Open Movie Project. Keep the original credits.
+Tears of Steel (en)
+Source: https://mango.blender.org/about/
+Original file: https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+License: https://creativecommons.org/licenses/by/3.0/
+The original video and credits are unchanged.
+
+Morevna
+Credit: Morevna Project. See the original credits for the cast, crew, music, and sound effects.
+Morevna – Episode 3 (en)
+Source: https://morevnaproject.org/anime/episode-3/
+Original file: https://archive.org/download/morevna-ep3/morevna-3.0.2-en-hq.mp4
+License: https://creativecommons.org/licenses/by-sa/4.0/
+The creator's archive listing also carries a CC BY-SA 3.0 notice: https://archive.org/details/morevna-ep3
+The original video and credits are unchanged.
+
+Morevna – Episode 4 (ru)
+Source: https://morevnaproject.org/anime/episode-4/
+Original file: https://archive.org/download/morevna-ep4/morevna-4.0.1-ru-hq.mp4
+License: https://creativecommons.org/licenses/by-sa/4.0/
+The original video and credits are unchanged.
+
+SideWays, Roving Web Series
+Credit: Sideways, Roving WebSeries. Keep the original credits.
+Strictly Moneyless (en)
+Source: https://side-ways.net/en/webseries/
+Original file: https://side-ways.net/episode1/VideoEP1.mov
+License: https://creativecommons.org/licenses/by-sa/3.0/
+The original video and credits are unchanged.
+
+Buy housing together (fr)
+Source: https://side-ways.net/en/webseries/
+Original file: https://side-ways.net/episode2/VideoEP2.mov
+License: https://creativecommons.org/licenses/by-sa/3.0/
+The original video and credits are unchanged.

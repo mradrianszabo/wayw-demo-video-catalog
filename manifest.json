@@ -1,0 +1,55 @@
+{
+  "schema": "wayw.torrent-catalog.wayw-demo-video.distribution",
+  "schemaVersion": 1,
+  "catalogId": "torrent.wayw-demo-video",
+  "currentRevision": 1,
+  "catalogMetadata": {
+    "version": 1,
+    "contentTypes": {
+      "primary": [
+        "movie",
+        "show",
+        "anime"
+      ],
+      "secondary": []
+    },
+    "languages": {
+      "primary": [
+        "en",
+        "fr",
+        "ru"
+      ],
+      "secondary": []
+    },
+    "accessModes": [
+      "torrent-file"
+    ],
+    "capabilities": [],
+    "requirements": [],
+    "guidance": {
+      "language": "hu",
+      "links": [
+        {
+          "id": "credits",
+          "label": "Szerzők és licencek",
+          "url": "https://raw.githubusercontent.com/mradrianszabo/wayw-demo-video-catalog/main/credits.txt"
+        }
+      ]
+    }
+  },
+  "presentation": {
+    "displayName": "WAYW – Videós demó",
+    "description": "Nyílt licencű film, anime és dokumentumsorozat. Források és szerzői kreditek a katalógus hivatkozásai között."
+  },
+  "producerCadence": {
+    "mode": "interval",
+    "intervalMs": 86400000
+  },
+  "snapshot": {
+    "revision": 1,
+    "filename": "snapshot-r1.jsonl.gz",
+    "compressedBytes": 1192,
+    "sha256": "bdcc9130dbbdfe02be242d33369d0252c47c3c73ea135bc6c0c0c77e151629c8"
+  },
+  "diffs": []
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "key": "movie:tears-of-steel",
+    "name": "Tears of Steel",
+    "mediaType": "MOVIE",
+    "domain": "movie",
+    "credit": "Blender Foundation / Mango Open Movie Project. Keep the original credits.",
+    "releases": [
+      {
+        "id": 1,
+        "key": "tears-of-steel",
+        "filename": "tears-of-steel.mov",
+        "name": "Tears of Steel",
+        "language": "en",
+        "source": "https://mango.blender.org/about/",
+        "webSeed": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  {
+    "key": "series:morevna",
+    "name": "Morevna",
+    "aliases": [
+      "Marya Morevna",
+      "The Beautiful Queen Marya Morevna",
+      "Моревна"
+    ],
+    "mediaType": "SHOW",
+    "domain": "anime",
+    "credit": "Morevna Project. See the original credits for the cast, crew, music, and sound effects.",
+    "releases": [
+      {
+        "id": 2,
+        "key": "morevna-s01e03",
+        "filename": "morevna-s01e03.mp4",
+        "name": "Morevna – Episode 3",
+        "episode": 3,
+        "language": "en",
+        "source": "https://morevnaproject.org/anime/episode-3/",
+        "webSeed": "https://archive.org/download/morevna-ep3/morevna-3.0.2-en-hq.mp4",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "licenseNote": "The creator's archive listing also carries a CC BY-SA 3.0 notice: https://archive.org/details/morevna-ep3"
+      },
+      {
+        "id": 3,
+        "key": "morevna-s01e04",
+        "filename": "morevna-s01e04.mp4",
+        "name": "Morevna – Episode 4",
+        "episode": 4,
+        "language": "ru",
+        "source": "https://morevnaproject.org/anime/episode-4/",
+        "webSeed": "https://archive.org/download/morevna-ep4/morevna-4.0.1-ru-hq.mp4",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "key": "series:sideways-roving-web-series",
+    "name": "SideWays, Roving Web Series",
+    "aliases": [
+      "SideWays",
+      "SideWays, la websérie itinérante"
+    ],
+    "mediaType": "SHOW",
+    "domain": "show",
+    "credit": "Sideways, Roving WebSeries. Keep the original credits.",
+    "releases": [
+      {
+        "id": 4,
+        "key": "sideways-s01e01",
+        "filename": "sideways-s01e01.mov",
+        "name": "Strictly Moneyless",
+        "episode": 1,
+        "language": "en",
+        "source": "https://side-ways.net/en/webseries/",
+        "webSeed": "https://side-ways.net/episode1/VideoEP1.mov",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "id": 5,
+        "key": "sideways-s01e02",
+        "filename": "sideways-s01e02.mov",
+        "name": "Buy housing together",
+        "episode": 2,
+        "language": "fr",
+        "source": "https://side-ways.net/en/webseries/",
+        "webSeed": "https://side-ways.net/episode2/VideoEP2.mov",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  }
+]

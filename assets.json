@@ -1,0 +1,42 @@
+{
+  "tears-of-steel": {
+    "length": 372178639,
+    "resolution": "720p",
+    "codec": "h264",
+    "infoHash": "ce26ae1a266d6fad849d72d6fd2db9eb6a4f37c9",
+    "sha256": "99e690fe77765b85dffc30d7afc26707d8887008b63bfd4ab3928d90f009c214",
+    "webSeed": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov"
+  },
+  "morevna-s01e03": {
+    "length": 117872027,
+    "resolution": "1080p",
+    "codec": "h264",
+    "infoHash": "604d35fc916ec9350c180f77bbc24d76662700be",
+    "sha256": "30396cf52279a10fbaee32fe609ec7a91204b5eafe34c9989b3c02f6b09c4081",
+    "webSeed": "https://archive.org/download/morevna-ep3/morevna-3.0.2-en-hq.mp4"
+  },
+  "morevna-s01e04": {
+    "length": 188766661,
+    "resolution": "1080p",
+    "codec": "h264",
+    "infoHash": "45e7778fa0578d9efdf74c53249da8c68ddcc3d7",
+    "sha256": "626c0f1e1cd3b7f541a8e30dfb3f26f9d9435056284a6b3f3611ebb879fe0ba1",
+    "webSeed": "https://archive.org/download/morevna-ep4/morevna-4.0.1-ru-hq.mp4"
+  },
+  "sideways-s01e01": {
+    "length": 572397822,
+    "resolution": "1080p",
+    "codec": "h264",
+    "infoHash": "46ae696ba793524e1fe0a349e6b59fdab9a711d9",
+    "sha256": "9badc384e518317a96007ed005b332ce795ffb2792a47b5cefb6cc9e0d591148",
+    "webSeed": "https://side-ways.net/episode1/VideoEP1.mov"
+  },
+  "sideways-s01e02": {
+    "length": 585010118,
+    "resolution": "1080p",
+    "codec": "h264",
+    "infoHash": "344ffb7f868ed6b4ab976b30ca8e04898f0f7095",
+    "sha256": "d894feba559bda4d4facac5f32d2fdc2862d1500fcc32440b0717ffccbc29c06",
+    "webSeed": "https://side-ways.net/episode2/VideoEP2.mov"
+  }
+}
