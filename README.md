@@ -1,12 +1,12 @@
-# WAYW videós demó
+# WAYW demófilmek
 
-A csomag az aktuális WAYW publikus torrentkatalógus-formátumát használja. Három címet és öt videót tartalmazó katalógust állít elő. A tartalmi licencek, szerzők és források a generált `credits.txt` fájlban szerepelnek.
+A csomag az aktuális WAYW publikus torrentkatalógus-formátumát használja. Az r2 kiadásban három rövidfilm van. A licencek, szerzők és források a generált `credits.txt` fájlban szerepelnek.
 
-| Cím | Kiadás | Hang |
-|---|---|---|
-| Tears of Steel | Blender Foundation, 720p | angol |
-| Morevna | 3. és 4. epizód | angol, illetve orosz |
-| SideWays, Roving Web Series | 1. és 2. epizód | angol, illetve francia |
+| Cím | Kiadás | Hang | TMDB |
+|---|---|---|---|
+| Tears of Steel | Blender Foundation, 720p | angol | [133701](https://www.themoviedb.org/movie/133701-tears-of-steel) |
+| Sintel | Blender Foundation, 2K sztereó | angol | [45745](https://www.themoviedb.org/movie/45745-sintel) |
+| Big Buck Bunny | Blender Foundation, 720p | szöveg nélküli | [10378](https://www.themoviedb.org/movie/10378-big-buck-bunny) |
 
 A torrentfájlok darabhash-ei az eredeti videófájlokból készültek. Mindegyik tartalmaz HTTPS webseedet az eredeti forráshoz. A letöltés az eredeti kiszolgáló és hálózat elérhetőségétől függ. A csomagban maguk a videófájlok nem szerepelnek.
 
@@ -22,14 +22,14 @@ A repository mappájában futtasd a parancsot Node.js 20 vagy újabb verzióval.
 node .\build-catalog.mjs https://static.example.org/wayw-demo/ .\publish
 ```
 
-A `publish` egy új kimeneti mappa. Töltsd fel a teljes tartalmát a megadott mappába. A szerver szolgálja ki a `manifest.json`, `snapshot-r1.jsonl.gz`, `credits.txt` és `torrents/` fájlokat, a gzip snapshot változatlan bájtjaival. A torrentútvonalak és a kreditoldal a megadott HTTPS címre mutatnak, ezért költözéskor új csomagot kell generálni. A Portálok oldalon WAYW katalógusként add hozzá a parancs által kiírt manifest URL-t.
+A `publish` egy új kimeneti mappa. Töltsd fel a teljes tartalmát a megadott mappába. A szerver szolgálja ki a `manifest.json`, `snapshot-r2.jsonl.gz`, `credits.txt` és `torrents/` fájlokat, a gzip snapshot változatlan bájtjaival. A torrentútvonalak és a kreditoldal a megadott HTTPS címre mutatnak, ezért költözéskor új csomagot kell generálni. A Portálok oldalon WAYW katalógusként add hozzá a parancs által kiírt manifest URL-t.
 
-A demó első kiadása r1. A telepített r1 snapshotját ne írd felül eltérő tartalommal. Ha a későbbi kiadás megváltozik, használj új revíziót vagy külön, új katalógusazonosságot az elkülönített próbához.
+A már telepített r1 a szokásos katalógusfrissítéskor átveszi az r2 teljes snapshotját. A korábbi snapshot és torrentek továbbra is elérhetők a repositoryban. Ha a későbbi kiadás megváltozik, használj új revíziót vagy külön katalógusazonosságot az elkülönített próbához.
 
 ## Mire terjed ki
 
 Az import a torrentkatalógus regisztrációját és rekordjait tölti be. A kezdőlapi megjelenés külön függ a futó WAYW kategória- és metaadat-feloldásától. A katalógus nem ír felül profilpreferenciákat és nem állítja, hogy a videókhoz magyar hangsáv tartozik.
 
-Az Aggregator importpróbája betöltötte mindhárom címet és öt kiadást, majd változatlan újraimportnál megtartotta az r1 revíziót. A libtorrent mind az öt torrent első és utolsó darabját letöltötte és ellenőrizte a webseedről. A teljes WAYW-lejátszás és a kezdőlapi megjelenés a céltelepítésen még ellenőrizendő.
+A TMDB-azonosítók a `titles.json` fájlban és a kreditoldalon szerepelnek. A külön demófilmslider és a gyári kategóriaépítés beállítása a WAYW alkalmazás oldalán külön változtatás.
 
 A `build-torrents.py` csak akkor kell, ha az eredeti fájlokból újra elő szeretnéd állítani a torrentfájlokat. A szokásos csomagoláshoz elég a mellékelt torrentfájlok, a `titles.json`, az `assets.json` és a Node-parancs. Az újraépítéshez szükséges az `ffprobe` és a Python `libtorrent`.

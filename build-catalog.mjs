@@ -18,11 +18,11 @@ const assets = JSON.parse(await readFile(dataUrl('assets.json'), 'utf8'));
 const output = resolve(outputPath);
 const catalogId = 'torrent.wayw-demo-video';
 const schema = 'wayw.torrent-catalog.wayw-demo-video';
-const revision = 1;
+const revision = 2;
 const metadata = {
   version: 1,
-  contentTypes: { primary: ['movie', 'show', 'anime'], secondary: [] },
-  languages: { primary: ['en', 'fr', 'ru'], secondary: [] },
+  contentTypes: { primary: ['movie'], secondary: [] },
+  languages: { primary: ['en'], secondary: [] },
   accessModes: ['torrent-file'],
   capabilities: [],
   requirements: [],
@@ -53,6 +53,9 @@ for (const title of titles) {
     ...(title.aliases ? { titleVariants: title.aliases } : {}),
   });
   credits.push(title.name, 'Credit: ' + title.credit);
+  if (title.tmdbId) {
+    credits.push('TMDB: https://www.themoviedb.org/movie/' + title.tmdbId);
+  }
   for (const release of title.releases) {
     const asset = assets[release.key];
     if (!asset || asset.webSeed !== release.webSeed) {
@@ -113,13 +116,13 @@ const manifest = {
   currentRevision: revision,
   catalogMetadata: metadata,
   presentation: {
-    displayName: 'WAYW – Videós demó',
-    description: 'Nyílt licencű film, anime és dokumentumsorozat. Források és szerzői kreditek a katalógus hivatkozásai között.',
+    displayName: 'WAYW – Demófilmek',
+    description: 'Három nyílt licencű rövidfilm. A szerzői kreditek és a források a katalógus hivatkozásai között találhatók.',
   },
   producerCadence: { mode: 'interval', intervalMs: 86400000 },
   snapshot: {
     revision,
-    filename: 'snapshot-r1.jsonl.gz',
+    filename: 'snapshot-r' + revision + '.jsonl.gz',
     compressedBytes: snapshot.length,
     sha256: createHash('sha256').update(snapshot).digest('hex'),
   },
@@ -131,6 +134,8 @@ await mkdir(resolve(output, 'torrents'));
 await Promise.all(torrents.map(({ name, bytes }) =>
   writeFile(resolve(output, 'torrents', name), bytes),
 ));
+const historicalCredits = await readFile(dataUrl('credits-r1.txt'), 'utf8');
+credits.push('--- Previous catalog revision (r1) ---', '', historicalCredits.trimEnd(), '');
 await writeFile(resolve(output, 'credits.txt'), credits.join('\n'), 'utf8');
 await writeFile(resolve(output, manifest.snapshot.filename), snapshot);
 await writeFile(resolve(output, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');

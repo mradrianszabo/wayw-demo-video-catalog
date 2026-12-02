@@ -2,22 +2,18 @@
   "schema": "wayw.torrent-catalog.wayw-demo-video.distribution",
   "schemaVersion": 1,
   "catalogId": "torrent.wayw-demo-video",
-  "currentRevision": 1,
+  "currentRevision": 2,
   "catalogMetadata": {
     "version": 1,
     "contentTypes": {
       "primary": [
-        "movie",
-        "show",
-        "anime"
+        "movie"
       ],
       "secondary": []
     },
     "languages": {
       "primary": [
-        "en",
-        "fr",
-        "ru"
+        "en"
       ],
       "secondary": []
     },
@@ -38,18 +34,18 @@
     }
   },
   "presentation": {
-    "displayName": "WAYW – Videós demó",
-    "description": "Nyílt licencű film, anime és dokumentumsorozat. Források és szerzői kreditek a katalógus hivatkozásai között."
+    "displayName": "WAYW – Demófilmek",
+    "description": "Három nyílt licencű rövidfilm. A szerzői kreditek és a források a katalógus hivatkozásai között találhatók."
   },
   "producerCadence": {
     "mode": "interval",
     "intervalMs": 86400000
   },
   "snapshot": {
-    "revision": 1,
-    "filename": "snapshot-r1.jsonl.gz",
-    "compressedBytes": 1192,
-    "sha256": "bdcc9130dbbdfe02be242d33369d0252c47c3c73ea135bc6c0c0c77e151629c8"
+    "revision": 2,
+    "filename": "snapshot-r2.jsonl.gz",
+    "compressedBytes": 811,
+    "sha256": "002edc43432f326e7b3bda303aafd13ea8b24ebc19cbc35bb1b98bdffaa135d6"
   },
   "diffs": []
 }

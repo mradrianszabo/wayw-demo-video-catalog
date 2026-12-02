@@ -2,6 +2,7 @@
   {
     "key": "movie:tears-of-steel",
     "name": "Tears of Steel",
+    "tmdbId": 133701,
     "mediaType": "MOVIE",
     "domain": "movie",
     "credit": "Blender Foundation / Mango Open Movie Project. Keep the original credits.",
@@ -19,74 +20,42 @@
     ]
   },
   {
-    "key": "series:morevna",
-    "name": "Morevna",
-    "aliases": [
-      "Marya Morevna",
-      "The Beautiful Queen Marya Morevna",
-      "Моревна"
-    ],
-    "mediaType": "SHOW",
-    "domain": "anime",
-    "credit": "Morevna Project. See the original credits for the cast, crew, music, and sound effects.",
+    "key": "movie:sintel",
+    "name": "Sintel",
+    "tmdbId": 45745,
+    "mediaType": "MOVIE",
+    "domain": "movie",
+    "credit": "Blender Foundation / Durian Open Movie Project. Keep the original credits.",
     "releases": [
       {
-        "id": 2,
-        "key": "morevna-s01e03",
-        "filename": "morevna-s01e03.mp4",
-        "name": "Morevna – Episode 3",
-        "episode": 3,
+        "id": 6,
+        "key": "sintel",
+        "filename": "sintel.mp4",
+        "name": "Sintel",
         "language": "en",
-        "source": "https://morevnaproject.org/anime/episode-3/",
-        "webSeed": "https://archive.org/download/morevna-ep3/morevna-3.0.2-en-hq.mp4",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "licenseNote": "The creator's archive listing also carries a CC BY-SA 3.0 notice: https://archive.org/details/morevna-ep3"
-      },
-      {
-        "id": 3,
-        "key": "morevna-s01e04",
-        "filename": "morevna-s01e04.mp4",
-        "name": "Morevna – Episode 4",
-        "episode": 4,
-        "language": "ru",
-        "source": "https://morevnaproject.org/anime/episode-4/",
-        "webSeed": "https://archive.org/download/morevna-ep4/morevna-4.0.1-ru-hq.mp4",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "source": "https://durian.blender.org/about/",
+        "webSeed": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
       }
     ]
   },
   {
-    "key": "series:sideways-roving-web-series",
-    "name": "SideWays, Roving Web Series",
-    "aliases": [
-      "SideWays",
-      "SideWays, la websérie itinérante"
-    ],
-    "mediaType": "SHOW",
-    "domain": "show",
-    "credit": "Sideways, Roving WebSeries. Keep the original credits.",
+    "key": "movie:big-buck-bunny",
+    "name": "Big Buck Bunny",
+    "tmdbId": 10378,
+    "mediaType": "MOVIE",
+    "domain": "movie",
+    "credit": "Copyright 2008, Blender Foundation / www.bigbuckbunny.org. Keep the original credits.",
     "releases": [
       {
-        "id": 4,
-        "key": "sideways-s01e01",
-        "filename": "sideways-s01e01.mov",
-        "name": "Strictly Moneyless",
-        "episode": 1,
-        "language": "en",
-        "source": "https://side-ways.net/en/webseries/",
-        "webSeed": "https://side-ways.net/episode1/VideoEP1.mov",
-        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      {
-        "id": 5,
-        "key": "sideways-s01e02",
-        "filename": "sideways-s01e02.mov",
-        "name": "Buy housing together",
-        "episode": 2,
-        "language": "fr",
-        "source": "https://side-ways.net/en/webseries/",
-        "webSeed": "https://side-ways.net/episode2/VideoEP2.mov",
-        "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+        "id": 7,
+        "key": "big-buck-bunny",
+        "filename": "big-buck-bunny.mov",
+        "name": "Big Buck Bunny",
+        "language": "und",
+        "source": "https://peach.blender.org/about/",
+        "webSeed": "https://archive.org/download/BigBuckBunny/big_buck_bunny_720p_h264.mov",
+        "license": "https://creativecommons.org/licenses/by/3.0/"
       }
     ]
   }

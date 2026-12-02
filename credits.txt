@@ -3,6 +3,38 @@ The videos remain subject to the licenses listed below.
 
 Tears of Steel
 Credit: Blender Foundation / Mango Open Movie Project. Keep the original credits.
+TMDB: https://www.themoviedb.org/movie/133701
+Tears of Steel (en)
+Source: https://mango.blender.org/about/
+Original file: https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+License: https://creativecommons.org/licenses/by/3.0/
+The original video and credits are unchanged.
+
+Sintel
+Credit: Blender Foundation / Durian Open Movie Project. Keep the original credits.
+TMDB: https://www.themoviedb.org/movie/45745
+Sintel (en)
+Source: https://durian.blender.org/about/
+Original file: https://archive.org/download/Sintel/sintel-2048-stereo.mp4
+License: https://creativecommons.org/licenses/by/3.0/
+The original video and credits are unchanged.
+
+Big Buck Bunny
+Credit: Copyright 2008, Blender Foundation / www.bigbuckbunny.org. Keep the original credits.
+TMDB: https://www.themoviedb.org/movie/10378
+Big Buck Bunny (und)
+Source: https://peach.blender.org/about/
+Original file: https://archive.org/download/BigBuckBunny/big_buck_bunny_720p_h264.mov
+License: https://creativecommons.org/licenses/by/3.0/
+The original video and credits are unchanged.
+
+--- Previous catalog revision (r1) ---
+
+WAYW Video Demo
+The videos remain subject to the licenses listed below.
+
+Tears of Steel
+Credit: Blender Foundation / Mango Open Movie Project. Keep the original credits.
 Tears of Steel (en)
 Source: https://mango.blender.org/about/
 Original file: https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
